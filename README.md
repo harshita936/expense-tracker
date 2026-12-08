@@ -36,10 +36,10 @@ ExpenseIQ is a full-stack personal finance application that helps you track ever
 
 ## 🧪 Comprehensive Automated Testing
 The application includes a fully isolated test suite with **40 automated test cases** covering backend routes, database interactions, auth, transaction bounds, and circuit-breaker cooldown limits:
-*   [tests/conftest.py](file:///c:/Users/DELL/Desktop/codes/expense-tracker/tests/conftest.py) — Standardized mocks for connection pools.
-*   [tests/test_auth.py](file:///c:/Users/DELL/Desktop/codes/expense-tracker/tests/test_auth.py) — Registration, password checks, login/logout, and profile routes.
-*   [tests/test_income.py](file:///c:/Users/DELL/Desktop/codes/expense-tracker/tests/test_income.py) & [tests/test_expenses.py](file:///c:/Users/DELL/Desktop/codes/expense-tracker/tests/test_expenses.py) — Bounds checking and categorization filters.
-*   [tests/test_advisor.py](file:///c:/Users/DELL/Desktop/codes/expense-tracker/tests/test_advisor.py) — Mocks AI providers and asserts circuit breaker state machine changes.
+*   [tests/conftest.py](tests/conftest.py) — Standardized mocks for connection pools.
+*   [tests/test_auth.py](tests/test_auth.py) — Registration, password checks, login/logout, and profile routes.
+*   [tests/test_income.py](tests/test_income.py) & [tests/test_expenses.py](tests/test_expenses.py) — Bounds checking and categorization filters.
+*   [tests/test_advisor.py](tests/test_advisor.py) — Mocks AI providers and asserts circuit breaker state machine changes.
 
 To run the full test suite locally:
 ```bash
